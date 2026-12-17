@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-signals"
+version = "0.1.0"
+description = "Observe what a public business website has and lacks without collecting lead data."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Shanker Chaturvedi" }]
+requires-python = ">=3.10"
+keywords = ["website-analysis", "site-observation", "public-html", "web-audit", "site-signals", "business-research", "html-parser", "web-crawler", "robots-aware", "provenance", "ai-agents", "hermes-skill", "cli", "python"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Ravishankerchaturvedi/website-signals"
+Issues = "https://github.com/Ravishankerchaturvedi/website-signals/issues"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+website-signals = "website_signals.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["website_signals*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

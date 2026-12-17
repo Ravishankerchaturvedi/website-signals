@@ -1,0 +1,15 @@
+{
+  "input": "wikipedia.org",
+  "observations": {
+    "description_present": true,
+    "heading_count": 7,
+    "language": "en",
+    "missing": ["about_page", "blog_page", "contact_page", "pricing_page", "social_links", "structured_data"],
+    "navigation_link_count": 391,
+    "present": ["call_to_action", "description", "favicon", "form", "headings", "mobile_viewport", "navigation", "open_graph", "search", "title"],
+    "social_link_count": 0,
+    "title": "WikipediaWikimedia Foundation"
+  },
+  "status": "ok",
+  "url": "https://www.wikipedia.org/"
+}

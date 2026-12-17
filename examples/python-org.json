@@ -1,0 +1,15 @@
+{
+  "input": "python.org",
+  "observations": {
+    "description_present": true,
+    "heading_count": 14,
+    "language": "en",
+    "missing": ["contact_page", "pricing_page"],
+    "navigation_link_count": 232,
+    "present": ["about_page", "blog_page", "call_to_action", "description", "favicon", "form", "headings", "mobile_viewport", "navigation", "open_graph", "search", "social_links", "structured_data", "title"],
+    "social_link_count": 2,
+    "title": "Welcome to Python.org"
+  },
+  "status": "ok",
+  "url": "https://www.python.org/"
+}
